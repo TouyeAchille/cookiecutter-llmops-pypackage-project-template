@@ -1,0 +1,11 @@
+{
+    "cname": null,
+    "custom_404": false,
+    "build_type": "workflow",
+    "source": {
+        "branch": "{{ cookiecutter.default_branch }}",
+        "path": "/"
+    },
+    "public": "{{ 'true' if cookiecutter.github_repo_visibility == 'public' else 'false' }}",
+    "https_enforced": true
+}
